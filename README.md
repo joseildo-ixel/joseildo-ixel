@@ -36,7 +36,7 @@ Tenho formação técnica em **Manutenção e Suporte em Informática** pelo IFP
 
 | Curso | Instituição | Status |
 |-------|------------|--------|
-| ADS - Análise e Desenvolvimento de Sistemas | IFPE Palmares | 🟢 Em andamento (3º período) |
+| ADS - Análise e Desenvolvimento de Sistemas | IFPE Palmares | 🟢 Em andamento (4º período) |
 | Técnico em Redes de Computadores | IFPE Palmares | 🟡 Cursou até o 2º período |
 | Técnico em Manutenção de Computadores | IFPE Palmares | ✅ Concluído |
 
