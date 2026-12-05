@@ -12,7 +12,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante do **3º período de Análise e Desenvolvimento de Sistemas (ADS)** no IFPE - Campus Palmares.
+Sou estudante do **4º período de Análise e Desenvolvimento de Sistemas (ADS)** no IFPE - Campus Palmares.
 
 Tenho formação técnica em **Manutenção e Suporte em Informática** pelo IFPE Palmares, e também cursei até o **2º período do curso Técnico em Redes de Computadores**.
 
